@@ -2,9 +2,9 @@
 airportsdata |downloads|
 ========================
 
-.. |ICAO| replace:: 28,417
+.. |ICAO| replace:: 28,423
 
-.. |IATA| replace:: 7,958
+.. |IATA| replace:: 7,964
 
 .. |LID| replace:: 12,625
 
@@ -52,7 +52,7 @@ Each entry consists of the following data:
 * ``iata``: IATA 3-letter Location Code (|IATA| entries) or an empty string [#]_;
 * ``name``: Official name (diacritized latin script);
 * ``city``: City (diacritized latin script), ideally using the local language or English;
-* ``subd``: Subdivision (e.g. state, province, region, etc.; diacritized latin script), ideally in local language or the English names of
+* ``subd``: Subdivision (e.g. state, province, region, etc.; latin script), ideally the English (or local language) names of
   `ISO 3166-2 <https://en.wikipedia.org/wiki/ISO_3166-2#Current_codes>`__;
 * ``country``: `ISO 3166-1 <https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes>`__ alpha-2 country code
   (plus ``XK`` for Kosovo);

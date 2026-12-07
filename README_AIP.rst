@@ -115,8 +115,8 @@ is contained here.
      - https://pre.enav.it/en/services/list
      - Registration required
    * - JP
-     - https://aisjapan.mlit.go.jp/
-     - Registration required
+     - https://web.swim.mlit.go.jp/f2eapr/AIP/html/history-en-JP.html?lang=en
+     - Registration required (SWIM portal account, AIP Browsing Service S2004)
    * - KH
      - https://aim.cats.com.kh/eaip.html
      - Registration required
