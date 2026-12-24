@@ -38,7 +38,7 @@ jobs:
 
     env:
       commitmsg: ${{ github.event.head_commit.message }} # only available at check-out; becomes env.commitmsg
-      UV_SYSTEM_PYTHON: 1 # for uv, turns on --system by default
+      UV_PIP_SYSTEM_PYTHON: 1 # for uv, turns on --system by default
 
     steps:
       - name: Harden the runner (Audit all outbound calls)
