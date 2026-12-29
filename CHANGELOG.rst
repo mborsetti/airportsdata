@@ -24,17 +24,28 @@ Unreleased
 
   - SWZL    , Base Aeroverde Airport, Rio Verde, Goiás, BR. Source: ROTAER.
 
-* Updated IATA locator (and potentially other data) for the following 49 airports:
+* Updated IATA locator (and potentially other data) for the following 143 airports:
 
   - 2LA8    , Fokker Field, Bush, Louisiana, US: iata "GWV" deleted.
   - AYDA    , Dahamo Airstrip, Dabo, Western, PG: iata "DAO" deleted.
   - BGSG/SGG, Sermiligaaq Heliport, Sermiligaaq, Sermersooq, GL: iata SGG added.
   - CAS2    , Moose Lake (Lodge) Airport, Moose Lake, British Columbia, CA: iata "YAD" deleted.
   - CYNN    , Nejanilini Lake Airport, Nejanilini Lake, Manitoba, CA: iata "YNN" deleted.
+  - CYPK    , Pitt Meadows Airport, Pitt Meadows, British Columbia, CA: iata "YPK" deleted.
   - EDAQ    , Halle-Oppin Airport, Oppin, Sachsen-Anhalt, DE: iata "ZHZ" deleted.
+  - EDDT    , Berlin-Tegel International Airport, Berlin, Berlin, DE: iata "TXL" deleted.
   - EDKB    , Bonn-Hangelar Airport, Bonn, Nordrhein-Westfalen, DE: iata "BNJ" deleted.
+  - EDQA    , Bamberg-Breitenau Airfield, Bamberg, Bavaria, DE: iata "QCB" deleted.
   - EG74    , Bruntingthorpe Airport, Bruntingthorpe, , GB: iata "LHB" deleted.
+  - EGPW    , Unst Airport, Shetland Islands, Scotland, GB: iata "UNT" deleted.
+  - EGQK    , RAF Kinloss, Kinloss, Scotland, GB: iata "FSS" deleted.
+  - EGXJ    , RAF Cottesmore, Cottesmore, England, GB: iata "OKH" deleted.
+  - EGXU    , RAF Linton-On-Ouse, Linton-On-Ouse, England, GB: iata "HRT" deleted.
+  - ETNH    , Hohn Airport, Hohn, Schleswig-Holstein, DE: iata "QCN" deleted.
   - EYSB    , Barysiai Airport, Barysiai, Siauliai, LT: iata "HLJ" deleted.
+  - FMCN    , Iconi Airport, Moroni, Grande Comore, KM: iata "YVA" deleted.
+  - FMSB    , Antsoa Airport, Beroroha, , MG: iata "WBO" deleted.
+  - FMSC    , Mandabe Airport, Mandabe, , MG: iata "WMD" deleted.
   - FZOK    , Kasongo Airport, Kasongo, Maniema, CD: iata "KGN" deleted.
   - GLBU    , Buchanan Airport, Buchanan, Sinoe, LR: iata "UCN" deleted.
   - GLLB/UCN, Lamco Airport, Buchanan, Grand Bassa, LR: iata UCN added.
@@ -45,37 +56,120 @@ Unreleased
   - KCTK    , Ingersoll Airport, Canton, Illinois, US: iata "CTK" deleted.
   - KW99/PGC, Grant County Airport, Petersburg, West Virginia, US: iata PGC added.
   - LFEC/OUI, Ouessant Airport, Ushant, Brittany, FR: iata OUI added.
+  - LFHS    , Bourg-Ceyzeriat Airport, Bourg/Ceyzeriat, Auvergne-Rhone-Alpes, FR: iata "XBK" deleted.
+  - LFHY    , Moulins-Montbeugny Airport, Moulins/Montbeugny, Auvergne-Rhone-Alpes, FR: iata "XMU" deleted.
   - LFMA    , Aix-en-Provence (BA 114) Airport, Aix-en-Provence, Provence-Alpes-Cote-d'Azur, FR: iata "QXB" deleted,
     city changed from "Lyon".
   - LGAT    , Athen Helenikon Airport, Athens, Attica, GR: iata "HEW" deleted.
   - LHPR    , Gyor-Per International Airport, Gyor, Gyor-Moson-Sopron, HU: iata "QGY" deleted.
   - LHUD    , Szeged Glider Airport, Szeged, Csongrad, HU: iata "QZD" deleted.
+  - LIAP    , L'Aquila / Preturo Airport, L'Aquila, Abruzzo, IT: iata "QAQ" deleted.
+  - LICZ    , Sigonella Airport, Sigonella, Sicily, IT: iata "NSY" deleted.
+  - LIET    , Tortoli' / Arbatax Airport, Arbatax, Sardinia, IT: iata "TTB" deleted.
+  - LIMG    , Villanova D'Albenga International Airport, Albenga, Liguria, IT: iata "ALL" deleted.
+  - LIQL    , Lucca / Tassignano Airport, Lucca, Tuscany, IT: iata "LCV" deleted.
+  - LIQS    , Siena / Ampugnano Airport, Siena, Tuscany, IT: iata "SAY" deleted.
   - LSGL    , Lausanne-la Blecherette Airport, Lausanne, Vaud, CH: iata "QLS" deleted.
   - LSGN    , Neuchatel Airport, Neuchatel, Neuchatel, CH: iata "QNC" deleted.
   - LSMI    , Interlaken Air Base, Interlaken, Bern, CH: iata "ZIN" deleted.
   - LSZG    , Grenchen Airport, Grenchen, Solothurn, CH: iata "ZHI" deleted.
   - LSZL    , Locarno Airport, Locarno, Ticino, CH: iata "ZJI" deleted.
+  - LYNS    , Cenej Airport, Novi Sad, , RS: iata "QND" deleted.
+  - LYVA    , Divci Airport, Valjevo, , RS: iata "QWV" deleted.
+  - LYZR    , Zrenjanin Airport, Zrenjanin, Vojvodina, RS: iata "ZRE" deleted.
+  - MDAB    , Arroyo Barril Airport, Arroyo Barril, Samana, DO: iata "EPS" deleted.
+  - MGPC    , Paso Caballos Airport, Paso Caballos, Peten, GT: iata "PCG" deleted.
   - MMSC    , San Cristobal De Las Casas Airport, San Cristobal de Las Casas, Chiapas, MX: iata "SZT" deleted.
+  - MMTX    , Tuxpan Airport, Zapotiltic, Jalisco, MX: iata "WIX" deleted.
+  - MRCR    , Carrillo Airport, Nicoya, Guanacaste, CR: iata "RIK" deleted.
+  - MRFL    , Flamingo Airport, Brasilito, Guanacaste, CR: iata "FMG" deleted.
+  - MUCO    , Colon Airport, Colon, Matanzas, CU: iata "QCO" deleted.
+  - MUMJ    , Mayajigua Airport, Mayajigua, Sancti-Spiritus, CU: iata "MJG" deleted.
+  - MUNB    , San Nicolas De Bari Airport, San Nicolas, Mayabeque, CU: iata "QSN" deleted.
+  - MUNC    , Nicaro Airport, Nicaro, Holguin, CU: iata "ICR" deleted.
   - MUPR    , Pinar Del Rio Airport, Pinar del Rio, Pinar-del-Rio, CU: iata "QPD" deleted.
+  - MYAK    , Congo Town Airport, Andros, South Andros, BS: iata "COX" deleted.
+  - MYPI    , Nassau Paradise Island Airport, Nassau, New-Providence, BS: iata "PID" deleted.
+  - NWWH    , Nesson Airport, Houailou, , NC: iata "HLU" deleted.
+  - NWWO    , Edmond Cane Airport, Ile Ouen, , NC: iata "IOU" deleted.
+  - OAZJ    , Zaranj Airport, Zaranj, , AF: iata "ZAJ" deleted.
+  - OEJB    , Jubail Airport, Jubail, Eastern Province, SA: iata "QJB" deleted.
   - OEKK/KMC, King Khaled Military City Airport, King Khaled Military City, , SA: iata changed from "HBT".
   - OERY    , Riyadh Air Base, Riyadh, Ar-Riyaḑ, SA: iata "XXN" deleted.
+  - OIBI    , Asaloyeh Airport, Asaloyeh, , IR: iata "AOY" deleted.
   - OPAB    , Abbottabad Airport, Abbottabad, Khyber-Pakhtunkhwa, PK: iata "AAW" deleted.
+  - OPBG    , Bhagatanwala Airport, Bhagatanwala, Punjab, PK: iata "BHW" deleted.
+  - OPBN    , Bannu Airport, Bannu, Khyber-Pakhtunkhwa, PK: iata "BNP" deleted.
+  - OPBR    , Bahawalnagar Airport, Bahawalnagar, Punjab, PK: iata "WGB" deleted.
+  - OPJA    , Shahbaz Air Base, Jacobabad, Sindh, PK: iata "JAG" deleted.
+  - OPPC    , Parachinar Airport, Parachinar, FATA, PK: iata "PAJ" deleted.
+  - OPSB    , Sibi Airport, Sibi, Balochistan, PK: iata "SBQ" deleted.
   - OPSW    , Sahiwal Airport, Sahiwal, Punjab, PK: iata "SWN" deleted.
+  - OTBH    , Al Udeid Air Base, Ar Rayyan, Baladiyat-ar-Rayyan, QA: iata "IUD" deleted.
+  - RCLG    , Taichung Airport, Taichung City, Taiwan, TW: iata "TXG" deleted.
+  - RCSQ    , Pingtung North Airport, Pingtung, Taiwan, TW: iata "PIF" deleted.
   - RJAN    , Niijima Airport, , Tokyo, JP: iata "IHA" deleted.
+  - RJNG    , Gifu Airport, Gifu, Gifu, JP: iata "QGU" deleted.
+  - RJTU    , Utsunomiya Airport, Utsunomiya, Tochigi, JP: iata "QUT" deleted.
+  - RKNC    , A-306 Airport, Chun Chon City, Gangwon-do, KR: iata "QUN" deleted.
+  - SADF    , San Fernando Airport, San Fernando, Buenos-Aires, AR: iata "FDO" deleted.
+  - SAWA    , Lago Argentino Airport, El Calafate, Santa Cruz, AR: iata "ING" deleted.
+  - SBBQ    , Major Brigadeiro Doorgal Borges Airport, Barbacena, Minas Gerais, BR: iata "QAK" deleted.
   - SBBU    , Bauru Airport, Bauru, São Paulo, BR: iata "BAU" deleted.
+  - SBTA    , Base de Aviacao de Taubate Airport, Taubate, São Paulo, BR: iata "QHP" deleted.
+  - SBYS    , Campo Fontenelle Airport, Pirassununga, São Paulo, BR: iata "QPS" deleted.
+  - SCLN    , Municipal de Linares Airport, Linares, Maule, CL: iata "ZLR" deleted.
+  - SCRG    , De La Independencia Airport, Rancagua, O'Higgins, CL: iata "QRC" deleted.
   - SCSF    , Victor Lafon Airport, San Felipe, Valparaiso, CL: iata "SSD" deleted.
+  - SDAM    , Amarais Airport, Campinas, São Paulo, BR: iata "CPQ" deleted.
+  - SDBK    , Botucatu Airport, Botucatu, São Paulo, BR: iata "QCJ" deleted.
+  - SDDR    , Dracena Airport, Dracena, São Paulo, BR: iata "QDC" deleted.
+  - SDKK    , Mococa Airport, Mococa, São Paulo, BR: iata "QOA" deleted.
+  - SDLP    , Lencois Paulista Airport, Lencois Paulista, São Paulo, BR: iata "QGC" deleted.
+  - SDNY    , Aeroclube Airport, Nova Iguacu, Rio de Janeiro, BR: iata "QNV" deleted.
+  - SDPW    , Piracicaba Airport, Piracicaba, São Paulo, BR: iata "QHB" deleted.
+  - SDRK    , Rio Claro Airport, Rio Claro, São Paulo, BR: iata "QIQ" deleted.
+  - SDRR    , Avare-Arandu Airport, Avare, São Paulo, BR: iata "QVP" deleted.
   - SDRS/REZ, Resende Airport, Resende, Rio de Janeiro, BR: iata changed from "QRZ".
+  - SDUO    , Alagoinhas Airport, Alagoinhas, Bahia, BR: iata "QGS" deleted.
+  - SDYM    , Limeira Airport, Limeira, São Paulo, BR: iata "QGB" deleted.
+  - SKFU    , Fundacion Airport, Fundacion, Magdalena, CO: iata "FDA" deleted.
+  - SKGZ    , Garzon La Jagua Airport, Garzon, Huila, CO: iata "GLJ" deleted.
+  - SKPQ    , German Olano Air Base, La Dorada, Cundinamarca, CO: iata "PQE" deleted.
+  - SNCX    , Colatina Airport, Colatina, Espírito Santo, BR: iata "QCH" deleted.
+  - SNIP    , Itapetinga Airport, Itapetinga, Bahia, BR: iata "QIT" deleted.
+  - SNKF    , Conselheiro Lafaiete Airport, Conselheiro Lafaiete, Minas Gerais, BR: iata "QDF" deleted.
+  - SNKN    , Currais Novos Airport, Currais Novos, Rio Grande do Norte, BR: iata "QCP" deleted.
+  - SNOB    , Sobral Airport, Sobral, Ceará, BR: iata "QBX" deleted.
+  - SNVI    , Melio Viana Airport, Tres Coracoes, Minas Gerais, BR: iata "QID" deleted.
+  - SNXS    , Fazenda Sao Braz Airport, Barra De Santo Antonio, Alagoas, BR: iata "QXC" deleted.
   - SNYH    , Agropecuaria Castanhais Airport, Cumaru Do Norte, Pará, BR: iata "ITI" deleted.
+  - SOOG    , Saint-Georges-de-l'Oyapock Airport, Saint-Georges-de-l'Oyapock Airport, Guyane, GF: iata "OXP" deleted.
+  - SPIZ    , Uchiza Airport, Uchiza, Huanuco, PE: iata "UCZ" deleted.
   - SPQN    , Requena Airport, Requena, Loreto, PE: iata "REQ" deleted.
+  - SSGY    , Guaira Airport, Guaira, Paraná, BR: iata "QGA" deleted.
+  - SSKS    , Cachoeira do Sul Airport, Cachoeira Do Sul, Rio Grande do Sul, BR: iata "QDB" deleted.
+  - SSKU    , Curitibanos Airport, Curitibanos, Santa Catarina, BR: iata "QCR" deleted.
+  - SSMF    , Mafra Airport, Mafra, Santa Catarina, BR: iata "QMF" deleted.
+  - SSNG    , Montenegro Airport, Montenegro, Rio Grande do Sul, BR: iata "QGF" deleted.
+  - SSNH    , Novo Hamburgo Airport, Novo Hamburgo, Rio Grande do Sul, BR: iata "QHV" deleted.
+  - SSQT    , Castro Airport, Castro, Paraná, BR: iata "QAC" deleted.
+  - SSSB    , Sao Borja Airport, Sao Borja, Rio Grande do Sul, BR: iata "QOJ" deleted.
+  - SSUV    , Uniao da Vitoria Airport, Uniao Da Vitoria, Paraná, BR: iata "QVB" deleted.
+  - SWTY    , Taguatinga Airport, Taguatinga, Tocantins, BR: iata "QHN" deleted.
+  - SYNA    , New Amsterdam Airport, New Amsterdam, East Berbice Corentyne, GY: iata "QSX" deleted.
   - UNIB/BKA, Baykit Airport, Baykit, , RU: iata BKA added.
   - UNIT/GOY, Tura Airport, Tura, , RU: iata GOY added.
+  - URRR    , Rostov-na-Donu Airport, Rostov-on-Don, Rostov, RU: iata "RVI" deleted.
   - UUBB    , Bykovo Airport, Moscow, Moscow-Oblast, RU: iata "BKA" deleted.
   - VCCG/ADP, Amparai Airport, Amparai, Eastern Province, LK: iata changed from "GOY".
   - VISP/SWN, Sarsawa Air Force Station, , Uttar Pradesh, IN: iata SWN added.
   - VLHS/HOE, Ban Huoeisay Airport, Ban Houayxay, Bokeo, LA: iata changed from "OUI".
+  - VTPU    , Uttaradit Airport, Uttaradit, Uttaradit, TH: iata "UTR" deleted.
   - WBGY    , Simanggang Airport, Simanggang, Sarawak, MY: iata "SGG" deleted.
   - WV66/GWV, Glendale Fokker Field, Glendale, West Virginia, US: iata GWV added.
   - ZGHC/HCJ, Hechi Jinchengjiang Airport, Hechi, Guangxi, CN: iata changed from "HNI".
+  - _OUK    , Out Skerries Airstrip, Shetland, Scotland, GB: iata "OUK" deleted.
 
 * Updated other data for the following 3 airports:
 
