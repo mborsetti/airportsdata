@@ -1,8 +1,3 @@
-- Updated other data for the following airport:
-
-  - VIHX/HWR, Halwara Airport, Ludhiana, Punjab, IN: name changed from "Halwara International Airport", latitude changed
-    from 30.7485 to 30.749167, longitude changed from 75.6298 to 75.63. Source: AIP India, VIHX AD 2, 26 November 2026.
-
 - Added 2 airports of the Philippines and corrected 5. Contributed by [Prince Wagan](https://github.com/princewagan). Source: ARINC (SkyVector) unless noted:
 
   - RPLH/LLC, Cagayan North International Airport, Lal-lo, Cagayan-Valley, PH: added.
@@ -15,13 +10,18 @@
   - RPUU    , Bulan Airport, Bulan, Bicol, PH: elevation changed from 3937 to 16.
   - RPVW/BPA, Borongan Airport, Borongan City, Eastern Visayas, PH: iata changed from "BPR".
 
-Updated FAA data:
+- Updated other data for the following airport:
+
+  - VIHX/HWR, Halwara Airport, Ludhiana, Punjab, IN: name changed from "Halwara International Airport", latitude changed
+    from 30.7485 to 30.749167, longitude changed from 75.6298 to 75.63. Source: AIP India, VIHX AD 2, 26 November 2026.
+
+Updated US data:
 
 - Updated FAA LIDs (and the pseudo-ICAO codes derived from them) for the following airport:
 
   - KO95    , Possumhaw Airport, Welch, Oklahoma, US: FAA LID changed from 9OK5 to O95 (was 9OK5).
 
-- Added the following 23 airports:
+- Added the following 23 US airports:
 
   - 03KS    , Hatcher Farm Airport, Topeka, Kansas, US.
   - 24AK    , Lake Camp Airstrip, King Salmon, Alaska, US.
@@ -47,7 +47,7 @@ Updated FAA data:
   - TA96    , Rebel Reds Airport, Ackerly, Texas, US.
   - TN55    , Larry Land Airport, Only, Tennessee, US.
 
-- Updated other data for the following 10 airports:
+- Updated other data for the following 10 US airports:
 
   - 09AN    , Kachemak Landing Airport, Homer, Alaska, US: elevation changed from 744 to 709, latitude changed from
     59.672108 to 59.672113, longitude changed from -151.657857 to -151.66232.
@@ -64,7 +64,7 @@ Updated FAA data:
     changed from 44.291163 to 44.291633, longitude changed from -73.283181 to -73.282911.
   - XS62    , Stahl Field, Gainesville, Texas, US: name changed from "Stahl Airport".
 
-- Removed the following 25 airports:
+- Removed the following 25 US airports:
 
   - 02XS     Seidel Ranch Airport, Elroy, Texas, US: LID not in A/FD.
   - 0II7     Frost Field, Greenfield, Indiana, US: LID not in A/FD.
@@ -92,5 +92,5 @@ Updated FAA data:
   - OH61     Amanda Airport, Amanda, Ohio, US: LID not in A/FD.
   - OI28     Lanker Airport, Mount Gilead, Ohio, US: LID not in A/FD.
 
-- Also updated the latitude, longitude and/or elevation of 64 airports where no change exceeded 0.1 degrees or 30 feet
+- Also updated the latitude, longitude and/or elevation of 64 US airports where no change exceeded 0.1 degrees or 30 feet
   (not itemized).
