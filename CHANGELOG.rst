@@ -11,22 +11,86 @@ on the UTC date of the release.
 Unreleased
 ==========
 
-* Updated IATA locator for the following 6 airports:
+* Updated ICAO designators for the following 3 airports:
 
+  - MGMM/FRS, Mundo Maya International Airport, San Benito, Peten, GT (was MGTK). Source: ARINC.
+  - SWEU/ITI, Fazenda Americana Airport, Itambacuri, Minas Gerais, BR (was SWZL); iata ITI added. Source: ROTAER.
+  - SYKA/KAI, Kaieteur Airport, Kaieteur Falls, Potaro-Siparuni, GY (was PKSA, "Kaieteur International Airport"); iata
+    changed from "KIA", ARP and elevation also updated. Source: ARINC.
+
+* Added the following airport:
+
+  - SWZL    , Base Aeroverde Airport, Rio Verde, Goiás, BR. Source: ROTAER.
+
+* Updated IATA locator (and potentially other data) for the following 49 airports:
+
+  - 2LA8    , Fokker Field, Bush, Louisiana, US: iata "GWV" deleted.
+  - AYDA    , Dahamo Airstrip, Dabo, Western, PG: iata "DAO" deleted.
+  - BGSG/SGG, Sermiligaaq Heliport, Sermiligaaq, Sermersooq, GL: iata SGG added.
+  - CAS2    , Moose Lake (Lodge) Airport, Moose Lake, British Columbia, CA: iata "YAD" deleted.
+  - CYNN    , Nejanilini Lake Airport, Nejanilini Lake, Manitoba, CA: iata "YNN" deleted.
+  - EDAQ    , Halle-Oppin Airport, Oppin, Sachsen-Anhalt, DE: iata "ZHZ" deleted.
+  - EDKB    , Bonn-Hangelar Airport, Bonn, Nordrhein-Westfalen, DE: iata "BNJ" deleted.
+  - EG74    , Bruntingthorpe Airport, Bruntingthorpe, , GB: iata "LHB" deleted.
+  - EYSB    , Barysiai Airport, Barysiai, Siauliai, LT: iata "HLJ" deleted.
+  - FZOK    , Kasongo Airport, Kasongo, Maniema, CD: iata "KGN" deleted.
+  - GLBU    , Buchanan Airport, Buchanan, Sinoe, LR: iata "UCN" deleted.
+  - GLLB/UCN, Lamco Airport, Buchanan, Grand Bassa, LR: iata UCN added.
+  - K1P1    , Plymouth Municipal Airport, Plymouth, New Hampshire, US: iata "PLY" deleted.
+  - K1V2    , Grant County Airport, Hyannis, Nebraska, US: iata "PGC" deleted.
+  - K7G9/CTK, Canton Municipal Airport, Canton, South Dakota, US: iata CTK added.
+  - KC65/PLY, Plymouth Municipal Airport, Plymouth, Indiana, US: iata PLY added.
+  - KCTK    , Ingersoll Airport, Canton, Illinois, US: iata "CTK" deleted.
+  - KW99/PGC, Grant County Airport, Petersburg, West Virginia, US: iata PGC added.
+  - LFEC/OUI, Ouessant Airport, Ushant, Brittany, FR: iata OUI added.
+  - LFMA    , Aix-en-Provence (BA 114) Airport, Aix-en-Provence, Provence-Alpes-Cote-d'Azur, FR: iata "QXB" deleted,
+    city changed from "Lyon".
+  - LGAT    , Athen Helenikon Airport, Athens, Attica, GR: iata "HEW" deleted.
+  - LHPR    , Gyor-Per International Airport, Gyor, Gyor-Moson-Sopron, HU: iata "QGY" deleted.
+  - LHUD    , Szeged Glider Airport, Szeged, Csongrad, HU: iata "QZD" deleted.
+  - LSGL    , Lausanne-la Blecherette Airport, Lausanne, Vaud, CH: iata "QLS" deleted.
+  - LSGN    , Neuchatel Airport, Neuchatel, Neuchatel, CH: iata "QNC" deleted.
+  - LSMI    , Interlaken Air Base, Interlaken, Bern, CH: iata "ZIN" deleted.
+  - LSZG    , Grenchen Airport, Grenchen, Solothurn, CH: iata "ZHI" deleted.
+  - LSZL    , Locarno Airport, Locarno, Ticino, CH: iata "ZJI" deleted.
   - MMSC    , San Cristobal De Las Casas Airport, San Cristobal de Las Casas, Chiapas, MX: iata "SZT" deleted.
   - MUPR    , Pinar Del Rio Airport, Pinar del Rio, Pinar-del-Rio, CU: iata "QPD" deleted.
+  - OEKK/KMC, King Khaled Military City Airport, King Khaled Military City, , SA: iata changed from "HBT".
   - OERY    , Riyadh Air Base, Riyadh, Ar-Riyaḑ, SA: iata "XXN" deleted.
   - OPAB    , Abbottabad Airport, Abbottabad, Khyber-Pakhtunkhwa, PK: iata "AAW" deleted.
+  - OPSW    , Sahiwal Airport, Sahiwal, Punjab, PK: iata "SWN" deleted.
+  - RJAN    , Niijima Airport, , Tokyo, JP: iata "IHA" deleted.
   - SBBU    , Bauru Airport, Bauru, São Paulo, BR: iata "BAU" deleted.
+  - SCSF    , Victor Lafon Airport, San Felipe, Valparaiso, CL: iata "SSD" deleted.
   - SDRS/REZ, Resende Airport, Resende, Rio de Janeiro, BR: iata changed from "QRZ".
+  - SNYH    , Agropecuaria Castanhais Airport, Cumaru Do Norte, Pará, BR: iata "ITI" deleted.
+  - SPQN    , Requena Airport, Requena, Loreto, PE: iata "REQ" deleted.
+  - UNIB/BKA, Baykit Airport, Baykit, , RU: iata BKA added.
+  - UNIT/GOY, Tura Airport, Tura, , RU: iata GOY added.
+  - UUBB    , Bykovo Airport, Moscow, Moscow-Oblast, RU: iata "BKA" deleted.
+  - VCCG/ADP, Amparai Airport, Amparai, Eastern Province, LK: iata changed from "GOY".
+  - VISP/SWN, Sarsawa Air Force Station, , Uttar Pradesh, IN: iata SWN added.
+  - VLHS/HOE, Ban Huoeisay Airport, Ban Houayxay, Bokeo, LA: iata changed from "OUI".
+  - WBGY    , Simanggang Airport, Simanggang, Sarawak, MY: iata "SGG" deleted.
+  - WV66/GWV, Glendale Fokker Field, Glendale, West Virginia, US: iata GWV added.
+  - ZGHC/HCJ, Hechi Jinchengjiang Airport, Hechi, Guangxi, CN: iata changed from "HNI".
 
-* Updated other data for the following airport:
+* Updated other data for the following 3 airports:
 
-  - LFMA/QXB, Aix-en-Provence (BA 114) Airport, Aix-en-Provence, Provence-Alpes-Cote-d'Azur, FR: city changed from
-    "Lyon".
+  - HAHU/HUE, Humera Airport, Humera, , ET: elevation changed from 1930 to 2579, latitude changed from 14.25 to 13.831,
+    longitude changed from 36.583 to 36.88217. Source: ARINC.
+  - YMIR/MWY, Miranda Downs Airport, , Queensland, AU: name changed from "Miralwyn Airport", subdivision changed from
+    "New South Wales", latitude changed from -30.15 to -17.3666, longitude changed from 147.33501 to 141.8666, tz
+    changed from "Australia/Sydney" to "Australia/Brisbane". Source for the name and state: AIP Australia, ERSA, 26
+    November 2026.
+  - _ZSP/ZSP, Zhushan Majiadu Airport (under construction, opening expected unknown), Shiyan, Hubei, CN: name changed
+    from "Zhushan Majiadu Airport (under construction, unknown coordinates)", latitude changed from 32.62918 to 32.2944,
+    longitude changed from 110.79801 to 110.0483.
 
-* Removed the following airport:
+* Removed the following 3 airports:
 
+  - MGMM/MCR, Melchor de Mencos Airport, Melchor de Mencos, Peten, GT: not in ARINC (MGMM reassigned, see above).
+  - SWEU    , Ecotur Univini Park Airport, Caracarai, Roraima, BR: SWEU reassigned, see above.
   - VTED/BAO, Udorn Air Base, Ban Mak Khaen, Changwat-Udon-Thani, TH: duplicate of VTUD/UTH.
 
 

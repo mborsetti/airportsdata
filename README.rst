@@ -2,9 +2,9 @@
 airportsdata |downloads|
 ========================
 
-.. |ICAO| replace:: 28,422
+.. |ICAO| replace:: 28,421
 
-.. |IATA| replace:: 7,960
+.. |IATA| replace:: 7,941
 
 .. |LID| replace:: 12,623
 
