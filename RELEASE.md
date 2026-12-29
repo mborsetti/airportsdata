@@ -1,4 +1,4 @@
-- Added 2 airports of the Philippines and corrected 5. Contributed by [Prince Wagan](https://github.com/princewagan). Source: ARINC (SkyVector) unless noted:
+- Added 2 airports of the Philippines and corrected 5. Contributed by [Prince Wagan](https://github.com/princewagan). Source: ARINC unless noted:
 
   - RPLH/LLC, Cagayan North International Airport, Lal-lo, Cagayan-Valley, PH: added.
   - RPLT    , Itbayat Airport, Itbayat, Cagayan-Valley, PH: subdivision changed from "ARMM".
