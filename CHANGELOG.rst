@@ -8,6 +8,28 @@ on the UTC date of the release.
 `Contributions <https://github.com/mborsetti/airportdata/blob/master/CHANGELOG.rst>`__ always welcomed!
 
 
+Unreleased
+==========
+
+* Updated IATA locator for the following 6 airports:
+
+  - MMSC    , San Cristobal De Las Casas Airport, San Cristobal de Las Casas, Chiapas, MX: iata "SZT" deleted.
+  - MUPR    , Pinar Del Rio Airport, Pinar del Rio, Pinar-del-Rio, CU: iata "QPD" deleted.
+  - OERY    , Riyadh Air Base, Riyadh, Ar-Riyaḑ, SA: iata "XXN" deleted.
+  - OPAB    , Abbottabad Airport, Abbottabad, Khyber-Pakhtunkhwa, PK: iata "AAW" deleted.
+  - SBBU    , Bauru Airport, Bauru, São Paulo, BR: iata "BAU" deleted.
+  - SDRS/REZ, Resende Airport, Resende, Rio de Janeiro, BR: iata changed from "QRZ".
+
+* Updated other data for the following airport:
+
+  - LFMA/QXB, Aix-en-Provence (BA 114) Airport, Aix-en-Provence, Provence-Alpes-Cote-d'Azur, FR: city changed from
+    "Lyon".
+
+* Removed the following airport:
+
+  - VTED/BAO, Udorn Air Base, Ban Mak Khaen, Changwat-Udon-Thani, TH: duplicate of VTUD/UTH.
+
+
 Version 20261229
 ================
 
