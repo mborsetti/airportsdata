@@ -20,11 +20,16 @@ Unreleased
   - SYKA/KAI, Kaieteur Airport, Kaieteur Falls, Potaro-Siparuni, GY (was PKSA, "Kaieteur International Airport"); iata
     changed from "KIA", ARP and elevation also updated. Source: ARINC.
 
-* Added the following airport:
+* Updated the pseudo-ICAO identifier of the following airport:
 
+  - EG78    , Out Skerries Airstrip, Shetland, Scotland, GB (was _OUK): iata "OUK" deleted.
+
+* Added the following 2 airports:
+
+  - OPSW/RZS, Sawan Airport, Sawan, Sindh, PK. Source for the ICAO code, ARP and elevation: ARINC.
   - SWZL    , Base Aeroverde Airport, Rio Verde, Goiás, BR. Source: ROTAER.
 
-* Updated IATA locator (and potentially other data) for the following 143 airports:
+* Updated IATA locator (and potentially other data) for the following 141 airports:
 
   - 2LA8    , Fokker Field, Bush, Louisiana, US: iata "GWV" deleted.
   - AYDA    , Dahamo Airstrip, Dabo, Western, PG: iata "DAO" deleted.
@@ -88,7 +93,7 @@ Unreleased
   - MUNB    , San Nicolas De Bari Airport, San Nicolas, Mayabeque, CU: iata "QSN" deleted.
   - MUNC    , Nicaro Airport, Nicaro, Holguin, CU: iata "ICR" deleted.
   - MUPR    , Pinar Del Rio Airport, Pinar del Rio, Pinar-del-Rio, CU: iata "QPD" deleted.
-  - MYAK    , Congo Town Airport, Andros, South Andros, BS: iata "COX" deleted.
+  - MYAK/TZN, Congo Town Airport, Andros, South Andros, BS: iata changed from "COX".
   - MYPI    , Nassau Paradise Island Airport, Nassau, New-Providence, BS: iata "PID" deleted.
   - NWWH    , Nesson Airport, Houailou, , NC: iata "HLU" deleted.
   - NWWO    , Edmond Cane Airport, Ile Ouen, , NC: iata "IOU" deleted.
@@ -104,8 +109,7 @@ Unreleased
   - OPJA    , Shahbaz Air Base, Jacobabad, Sindh, PK: iata "JAG" deleted.
   - OPPC    , Parachinar Airport, Parachinar, FATA, PK: iata "PAJ" deleted.
   - OPSB    , Sibi Airport, Sibi, Balochistan, PK: iata "SBQ" deleted.
-  - OPSW    , Sahiwal Airport, Sahiwal, Punjab, PK: iata "SWN" deleted.
-  - OTBH    , Al Udeid Air Base, Ar Rayyan, Baladiyat-ar-Rayyan, QA: iata "IUD" deleted.
+  - OTBH/XJD, Al Udeid Air Base, Ar Rayyan, Baladiyat-ar-Rayyan, QA: iata changed from "IUD".
   - RCLG    , Taichung Airport, Taichung City, Taiwan, TW: iata "TXG" deleted.
   - RCSQ    , Pingtung North Airport, Pingtung, Taiwan, TW: iata "PIF" deleted.
   - RJAN    , Niijima Airport, , Tokyo, JP: iata "IHA" deleted.
@@ -135,7 +139,7 @@ Unreleased
   - SDYM    , Limeira Airport, Limeira, São Paulo, BR: iata "QGB" deleted.
   - SKFU    , Fundacion Airport, Fundacion, Magdalena, CO: iata "FDA" deleted.
   - SKGZ    , Garzon La Jagua Airport, Garzon, Huila, CO: iata "GLJ" deleted.
-  - SKPQ    , German Olano Air Base, La Dorada, Cundinamarca, CO: iata "PQE" deleted.
+  - SKPQ/PAL, German Olano Air Base, La Dorada, Cundinamarca, CO: iata changed from "PQE".
   - SNCX    , Colatina Airport, Colatina, Espírito Santo, BR: iata "QCH" deleted.
   - SNIP    , Itapetinga Airport, Itapetinga, Bahia, BR: iata "QIT" deleted.
   - SNKF    , Conselheiro Lafaiete Airport, Conselheiro Lafaiete, Minas Gerais, BR: iata "QDF" deleted.
@@ -144,18 +148,19 @@ Unreleased
   - SNVI    , Melio Viana Airport, Tres Coracoes, Minas Gerais, BR: iata "QID" deleted.
   - SNXS    , Fazenda Sao Braz Airport, Barra De Santo Antonio, Alagoas, BR: iata "QXC" deleted.
   - SNYH    , Agropecuaria Castanhais Airport, Cumaru Do Norte, Pará, BR: iata "ITI" deleted.
-  - SOOG    , Saint-Georges-de-l'Oyapock Airport, Saint-Georges-de-l'Oyapock Airport, Guyane, GF: iata "OXP" deleted.
+  - SOOG/OYP, Saint-Georges-de-l'Oyapock Airport, Saint-Georges-de-l'Oyapock Airport, Guyane, GF: iata changed from
+    "OXP".
   - SPIZ    , Uchiza Airport, Uchiza, Huanuco, PE: iata "UCZ" deleted.
   - SPQN    , Requena Airport, Requena, Loreto, PE: iata "REQ" deleted.
-  - SSGY    , Guaira Airport, Guaira, Paraná, BR: iata "QGA" deleted.
+  - SSGY/GGJ, Guaira Airport, Guaira, Paraná, BR: iata changed from "QGA".
   - SSKS    , Cachoeira do Sul Airport, Cachoeira Do Sul, Rio Grande do Sul, BR: iata "QDB" deleted.
   - SSKU    , Curitibanos Airport, Curitibanos, Santa Catarina, BR: iata "QCR" deleted.
   - SSMF    , Mafra Airport, Mafra, Santa Catarina, BR: iata "QMF" deleted.
   - SSNG    , Montenegro Airport, Montenegro, Rio Grande do Sul, BR: iata "QGF" deleted.
   - SSNH    , Novo Hamburgo Airport, Novo Hamburgo, Rio Grande do Sul, BR: iata "QHV" deleted.
   - SSQT    , Castro Airport, Castro, Paraná, BR: iata "QAC" deleted.
-  - SSSB    , Sao Borja Airport, Sao Borja, Rio Grande do Sul, BR: iata "QOJ" deleted.
-  - SSUV    , Uniao da Vitoria Airport, Uniao Da Vitoria, Paraná, BR: iata "QVB" deleted.
+  - SSSB/JBS, Sao Borja Airport, Sao Borja, Rio Grande do Sul, BR: iata changed from "QOJ".
+  - SSUV/UVI, Uniao da Vitoria Airport, Uniao Da Vitoria, Paraná, BR: iata changed from "QVB".
   - SWTY    , Taguatinga Airport, Taguatinga, Tocantins, BR: iata "QHN" deleted.
   - SYNA    , New Amsterdam Airport, New Amsterdam, East Berbice Corentyne, GY: iata "QSX" deleted.
   - UNIB/BKA, Baykit Airport, Baykit, , RU: iata BKA added.
@@ -169,7 +174,6 @@ Unreleased
   - WBGY    , Simanggang Airport, Simanggang, Sarawak, MY: iata "SGG" deleted.
   - WV66/GWV, Glendale Fokker Field, Glendale, West Virginia, US: iata GWV added.
   - ZGHC/HCJ, Hechi Jinchengjiang Airport, Hechi, Guangxi, CN: iata changed from "HNI".
-  - _OUK    , Out Skerries Airstrip, Shetland, Scotland, GB: iata "OUK" deleted.
 
 * Updated other data for the following 3 airports:
 
@@ -183,9 +187,10 @@ Unreleased
     from "Zhushan Majiadu Airport (under construction, unknown coordinates)", latitude changed from 32.62918 to 32.2944,
     longitude changed from 110.79801 to 110.0483.
 
-* Removed the following 3 airports:
+* Removed the following 4 airports:
 
   - MGMM/MCR, Melchor de Mencos Airport, Melchor de Mencos, Peten, GT: not in ARINC (MGMM reassigned, see above).
+  - OPSW/SWN, Sahiwal Airport, Sahiwal, Punjab, PK: OPSW is Sawan Airport, see above.
   - SIRR    , Lagoa dos Coqueiros Airport, Paranaita, Mato Grosso, BR: not in ROTAER or the ANAC registers (SIRR
     reassigned, see above).
   - VTED/BAO, Udorn Air Base, Ban Mak Khaen, Changwat-Udon-Thani, TH: duplicate of VTUD/UTH.
