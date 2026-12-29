@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Dict, Literal, TypedDict, cast
 
 __project_name__ = __package__
-__min_python_version__ = (3, 10)  # minimum version of Python required to run; supported until October 2025
+__min_python_version__ = (3, 12)  # minimum version of Python required to run; supported until October 2027
 __version__ = '20261229'  # numbering follows the release date (UTC), 8 digits: dotted forms sort lower in PEP 440
 __author__ = 'Mike Borsetti <mike@borsetti.com>'
 __copyright__ = 'Copyright 2020- Mike Borsetti'
@@ -88,29 +88,11 @@ def load_iata_macs() -> dict[str, IATAMAC]:
     airports = load('IATA')
     this_dir = Path(__file__).parent
     iata_macs: dict[str, IATAMAC] = {}
-    row_d: dict[str, str]
-    multi_airport_city_code = ''
-    name = ''
-    country = ''
-    airport = ''
     with this_dir.joinpath('iata_macs.csv').open(encoding='utf8') as f:
         reader = csv.DictReader(f, quoting=csv.QUOTE_NONNUMERIC)
-        for row_d in reader:
-            for key, value in row_d.items():
-                if key == 'Country':
-                    country = value
-                elif key == 'City Code':
-                    multi_airport_city_code = value
-                elif key == 'City Name':
-                    name = value
-                elif key == 'Airport Code':
-                    airport = value
-            if multi_airport_city_code not in iata_macs:
-                iata_macs[multi_airport_city_code] = {
-                    'name': name,
-                    'country': country,
-                    'airports': {airport: airports[airport]},
-                }
-            else:
-                iata_macs[multi_airport_city_code]['airports'][airport] = airports[airport]
+        for row in reader:
+            iata_mac = iata_macs.setdefault(
+                row['City Code'], {'name': row['City Name'], 'country': row['Country'], 'airports': {}}
+            )
+            iata_mac['airports'][row['Airport Code']] = airports[row['Airport Code']]
     return iata_macs
