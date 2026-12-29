@@ -2,11 +2,11 @@
 airportsdata |downloads|
 ========================
 
-.. |ICAO| replace:: 28,423
+.. |ICAO| replace:: 28,421
 
 .. |IATA| replace:: 7,964
 
-.. |LID| replace:: 12,625
+.. |LID| replace:: 12,623
 
 .. |pyversion| image:: https://img.shields.io/pypi/v/airportsdata.svg
     :target: https://pypi.org/project/airportsdata/
