@@ -11,9 +11,11 @@ on the UTC date of the release.
 Unreleased
 ==========
 
-* Updated ICAO designators for the following 3 airports:
+* Updated ICAO designators for the following 4 airports:
 
   - MGMM/FRS, Mundo Maya International Airport, San Benito, Peten, GT (was MGTK). Source: ARINC.
+  - SIRR    , Ecotur Univini Park Airport, Caracarai, Roraima, BR (was SWEU); ARP and elevation also updated. Source:
+    ROTAER.
   - SWEU/ITI, Fazenda Americana Airport, Itambacuri, Minas Gerais, BR (was SWZL); iata ITI added. Source: ROTAER.
   - SYKA/KAI, Kaieteur Airport, Kaieteur Falls, Potaro-Siparuni, GY (was PKSA, "Kaieteur International Airport"); iata
     changed from "KIA", ARP and elevation also updated. Source: ARINC.
@@ -90,7 +92,8 @@ Unreleased
 * Removed the following 3 airports:
 
   - MGMM/MCR, Melchor de Mencos Airport, Melchor de Mencos, Peten, GT: not in ARINC (MGMM reassigned, see above).
-  - SWEU    , Ecotur Univini Park Airport, Caracarai, Roraima, BR: SWEU reassigned, see above.
+  - SIRR    , Lagoa dos Coqueiros Airport, Paranaita, Mato Grosso, BR: not in ROTAER or the ANAC registers (SIRR
+    reassigned, see above).
   - VTED/BAO, Udorn Air Base, Ban Mak Khaen, Changwat-Udon-Thani, TH: duplicate of VTUD/UTH.
 
 
