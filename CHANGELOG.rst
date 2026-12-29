@@ -16,6 +16,19 @@ Unreleased
   - VIHX/HWR, Halwara Airport, Ludhiana, Punjab, IN: name changed from "Halwara International Airport", latitude changed
     from 30.7485 to 30.749167, longitude changed from 75.6298 to 75.63. Source: AIP India, VIHX AD 2, 26 November 2026.
 
+* Added 2 airports of the Philippines and corrected 5. Contributed by `Prince Wagan
+  <https://github.com/princewagan>`__. Source: ARINC (SkyVector) unless noted:
+
+  - RPLH/LLC, Cagayan North International Airport, Lal-lo, Cagayan-Valley, PH: added.
+  - RPLT    , Itbayat Airport, Itbayat, Cagayan-Valley, PH: subdivision changed from "ARMM".
+  - RPMN/TWT, Sanga-Sanga Airport, Bongao, ARMM, PH: iata changed from "SGS", name changed from "Sanga Sanga Airport".
+  - RPSD/RZP, Cesar Lim Rodriguez Airport, Taytay, Mimaropa, PH: city changed from "Taytay Airport", latitude changed
+    from 10.81874 to 11.05056, longitude changed from 119.5077 to 119.51917 (not AIP-verified; the airport is not in
+    ARINC data).
+  - RPSV/SWL, San Vicente Airport, San Vicente, Mimaropa, PH: added.
+  - RPUU    , Bulan Airport, Bulan, Bicol, PH: elevation changed from 3937 to 16.
+  - RPVW/BPA, Borongan Airport, Borongan City, Eastern Visayas, PH: iata changed from "BPR".
+
 Updated FAA data:
 
 * Updated FAA LIDs (and the pseudo-ICAO codes derived from them) for the following airport:
