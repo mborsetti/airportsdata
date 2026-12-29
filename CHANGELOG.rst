@@ -8,6 +8,15 @@ on the UTC date of the release.
 `Contributions <https://github.com/mborsetti/airportdata/blob/master/CHANGELOG.rst>`__ always welcomed!
 
 
+Unreleased
+==========
+
+* Updated other data for the following airport:
+
+  - VIHX/HWR, Halwara Airport, Ludhiana, Punjab, IN: name changed from "Halwara International Airport", latitude changed
+    from 30.7485 to 30.749167, longitude changed from 75.6298 to 75.63. Source: AIP India, VIHX AD 2, 26 November 2026.
+
+
 Version 20261207
 ================
 
